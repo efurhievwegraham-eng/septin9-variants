@@ -39,7 +39,7 @@ affected carriers, family segregation, laboratory data, the final class and the 
 
 ## Authorship
 
-Code and draft report written with Claude (Anthropic). Manual review and final classifications: pending.
+Graham Efurhievwe MBBS + python
 
 ## Data
 
