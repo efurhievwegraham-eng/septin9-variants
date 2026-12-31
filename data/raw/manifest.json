@@ -1,0 +1,15 @@
+{
+  "retrieved_utc": "2026-12-30 09:21",
+  "gene": "SEPTIN9",
+  "transcript": "ENST00000427177 / NM_001113491.2",
+  "gnomad_dataset": "gnomad_r4",
+  "genome_build": "GRCh38",
+  "sha256": {
+    "clinvar.json.gz": "bf62b545b41bac087cedc7dfe486960905f2db588a7bd91a67e2a99829e73bde",
+    "clinvar_conflicts.json.gz": "b9ff08e77885f400081b6d8201ed9c760195411d8da58dbc0c6077a493fd8c0f",
+    "gnomad_gene.json.gz": "75aeee3eb47d667fed3f12a97406a711745265bea4f8834c4a9fa3b841fb5508",
+    "gnomad_nigerian.json.gz": "c04ab7c6a277dddc6647a77b51f1920776c3955e2f3b4cd2f966ccfe124abac4",
+    "gnomad_variants.json.gz": "6101ed3eff063daec0e3bd78f82de322d18ca908973b0590599cc29e36735939",
+    "revel.json.gz": "6a4bc7e17400d5f306064014650d51ba768b87e289ac63478ebf582873869cbd"
+  }
+}

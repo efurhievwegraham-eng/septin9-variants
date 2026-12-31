@@ -1,0 +1,86 @@
+{
+  "retrieved_utc": "2026-12-30 09:21",
+  "clinvar_records_total": 839,
+  "clinvar_without_a_simple_position": 37,
+  "protein_altering_in_clinvar": 325,
+  "protein_altering_seen_in_gnomad": 742,
+  "seen_in_african_ancestry": 131,
+  "seen_in_yoruba_or_esan_genomes": 3,
+  "clinvar_class_all": {
+    "Uncertain significance": 273,
+    "Conflicting classifications of pathogenicity": 32,
+    "Likely benign": 7,
+    "No germline class": 5,
+    "Pathogenic": 3,
+    "Benign": 3,
+    "Benign/Likely benign": 3
+  },
+  "unsettled_in_clinvar": 305,
+  "unsettled_seen_in_african_ancestry": 81,
+  "unsettled_provisional": {
+    "Uncertain": 280,
+    "Likely benign": 25
+  },
+  "unsettled_bs1": 29,
+  "unsettled_bs1_same_event_pairs": 1,
+  "unsettled_bs1_needing_african_data": [
+    "p.Arg10Trp",
+    "p.Arg163Trp",
+    "p.Thr235Ala"
+  ],
+  "unsettled_likely_benign_needing_african_data": [
+    "p.Arg10Trp",
+    "p.Arg163Trp",
+    "p.Thr235Ala"
+  ],
+  "conflicts_involving_a_pathogenic_call": 0,
+  "yoruba_and_esan_people": 240,
+  "bs1_threshold": 0.0001,
+  "gene_constraint": {
+    "mis_z": 2.5731242954651212,
+    "oe_lof_upper": 0.36529893463690427,
+    "oe_mis": 0.7897050369216384,
+    "pLI": 0.9999911029971243
+  },
+  "positive_controls": [
+    {
+      "known_pathogenic_control": "5'UTR -131G>C",
+      "hgvsc": "c.76+12996G>C",
+      "hgvsp": "",
+      "joint_ac": 0,
+      "afr_ac": 0,
+      "revel": null,
+      "spliceai": null,
+      "frequency_evidence": "",
+      "prediction_evidence": "",
+      "points": 0.0,
+      "provisional_class": "Uncertain"
+    },
+    {
+      "known_pathogenic_control": "R88W",
+      "hgvsc": "c.316C>T",
+      "hgvsp": "p.Arg106Trp",
+      "joint_ac": 1,
+      "afr_ac": 0,
+      "revel": 0.363,
+      "spliceai": 0.0,
+      "frequency_evidence": "",
+      "prediction_evidence": "",
+      "points": 0.0,
+      "provisional_class": "Uncertain"
+    },
+    {
+      "known_pathogenic_control": "S93F",
+      "hgvsc": "c.332C>T",
+      "hgvsp": "p.Ser111Phe",
+      "joint_ac": 0,
+      "afr_ac": 0,
+      "revel": 0.338,
+      "spliceai": null,
+      "frequency_evidence": "PM2_Supporting",
+      "prediction_evidence": "",
+      "points": 1.0,
+      "provisional_class": "Uncertain"
+    }
+  ]
+}
